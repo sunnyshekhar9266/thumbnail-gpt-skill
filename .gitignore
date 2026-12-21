@@ -1,0 +1,13 @@
+﻿# never commit personal images, outputs, keys or envs
+refs/
+out/
+thumbnail/
+*.png
+*.jpg
+*.jpeg
+*.webp
+.env
+.env.*
+*.key
+.venv/
+__pycache__/

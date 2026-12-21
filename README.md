@@ -62,6 +62,35 @@ my-refs/
 
 Claude replies in the same ChatGPT chat, so the references stay in context. Ask for 2-3 variants and pick one. Add the title text yourself in your editor so it stays editable.
 
+## You don't write the prompt, Claude does
+
+If you already have a video (or a frame) and your pictures, you only tell Claude what the video is about. Claude writes the ChatGPT prompt for you, uploads your pictures, sends it and checks the result.
+
+Just say, for example:
+
+> Use thumbnail-gpt. My video is "I survived 6 stars for 5 minutes". Here is the video, my face photo and my game logo.
+
+Claude then:
+
+1. Pulls the best frame from your video with ffmpeg (or uses the picture you give it).
+2. Looks at your pictures and numbers them (Image 1 = scene, Image 2 = your face, Image 3 = logo).
+3. Picks a mood from your title (shocked, serious, calm) and decides lighting, colour and expression.
+4. Writes the full prompt, like this:
+
+```
+Make a 16:9 YouTube thumbnail.
+Image 1 is the game scene: keep it as the background.
+Image 2 is the real person: keep the face and features exactly, expression: shocked, looking at the camera.
+Image 3 is the game logo: place it unchanged in the top right.
+Mood: intense, red and orange lighting, high contrast.
+Do not add any text.
+```
+
+5. Uploads the pictures, sends the prompt, waits for the image and checks that the face and logo are correct.
+6. Shows you the result and asks what to change. You only say things like "make it more shocked", Claude edits the prompt and tries again.
+
+You never have to write or paste a prompt yourself. If you want to see or edit the prompt before it is sent, ask Claude to show it first.
+
 ## Example
 
 A thumbnail made with the ChatGPT workflow for the video "What if you kill Mendez". The inputs were two game frames (one per character) and the game logo.

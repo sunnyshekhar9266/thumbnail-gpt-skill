@@ -14,6 +14,20 @@ references and submit the prompt for them, then check the result.
 - **Logos**: the game logo and channel logo as PNGs. Use the real files, never ask the model to redraw a logo.
 - **Mood / title**: decides lighting, colour and expression (shocked, serious, calm).
 
+## Writing the prompt (Claude does this, the user never has to)
+1. Look at every reference image and number them in upload order.
+2. Choose the mood from the title, then lighting, colour and expression.
+3. Fill this template and send it (show it to the user first if they ask):
+```
+Make a 16:9 YouTube thumbnail.
+Image 1 is the scene: keep it as the background.
+Image 2 is the real person: keep the face and features exactly, expression: <expression>.
+Image 3 is the logo: place it unchanged in the <corner>.
+Mood: <mood>, <lighting and colour>.
+Do not add any text.
+```
+4. On feedback, change only the part the user mentioned and resend in the same chat.
+
 ## Route A: browser (uses the ChatGPT subscription, no extra cost)
 Requires a browser tool the assistant can drive and a browser already signed in to chatgpt.com.
 Never type or ask for the user's password; if logged out, ask the user to sign in themselves.

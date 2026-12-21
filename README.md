@@ -62,6 +62,22 @@ my-refs/
 
 Claude replies in the same ChatGPT chat, so the references stay in context. Ask for 2-3 variants and pick one. Add the title text yourself in your editor so it stays editable.
 
+## Example
+
+A thumbnail made with the ChatGPT workflow for the video "What if you kill Mendez". The inputs were two game frames (one per character) and the game logo.
+
+![Example thumbnail: KILL MENDEZ?](docs/examples/kill-mendez.jpg)
+
+| | |
+|---|---|
+| **Mood** | Tense, red lighting, serious expressions |
+| **Image 1** | Game frame of the main character, kept as the left half |
+| **Image 2** | Game frame of Mendez, kept as the right half |
+| **Image 3** | Game logo, placed unchanged in the top-left corner |
+| **Prompt idea** | "Image 1 is the left character: keep face and features exactly. Image 2 is the right character: keep as is. Image 3 is the logo: place unchanged top left. Red split-screen, bold white and red lettering." |
+
+Characters and logo belong to their respective owners and are shown only as an example of the output.
+
 ## Demo: API route (optional)
 
 For people with OpenAI API credit. The key is read only from the environment, never from a file.

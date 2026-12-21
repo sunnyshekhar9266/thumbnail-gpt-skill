@@ -11,3 +11,7 @@ thumbnail/
 *.key
 .venv/
 __pycache__/
+
+# allow README example images only
+!docs/examples/
+!docs/examples/*.jpg

@@ -10,7 +10,7 @@ A Claude skill that makes YouTube thumbnails by driving ChatGPT image generation
 - `docs/layouts.md`: which layout fits which kind of video.
 - `scripts/add_text.py`: adds lettering, stickers, arrows and logos afterwards, free and offline.
 
-See SKILL.md. No keys, photos or personal data are stored in this repo.
+See SKILL.md. No keys or private data are stored in this repo. The only pictures are the example thumbnails in `docs/examples`. Your own photos stay in your own folder.
 
 ## Requirements
 
@@ -135,13 +135,13 @@ A thumbnail made with the ChatGPT workflow for the video "What if you kill Mende
 | **Image 3** | Game logo, placed unchanged in the top-left corner |
 | **Prompt idea** | "Image 1 is the left character: keep face and features exactly. Image 2 is the right character: keep as is. Image 3 is the logo: place unchanged top left. Red split-screen, bold white and red lettering." |
 
-### More examples, no AI image needed
+### More examples with a real face
 
-These were built with the free option in `SKILL.md` (Route C): real game frames, the real logo, and lettering added with code.
+One face photo went in, and ChatGPT changed only the expression, light and scene. The lettering, arrows and tags were added afterwards. The person shown is the creator of this skill.
 
-| Split face | Before / after | Arrow |
+| Split face | Me against many | Arrow |
 |---|---|---|
-| ![100% to 0%](docs/examples/restart-100-to-0.jpg) | ![Broke / Rich](docs/examples/broke-rich.jpg) | ![Bigfoot?](docs/examples/bigfoot.jpg) |
+| ![Broke / Rich](docs/examples/broke-rich-face.jpg) | ![CS2 1v5](docs/examples/cs2-1v5-face.jpg) | ![Bigfoot?](docs/examples/bigfoot-face.jpg) |
 
 Characters, game images and logos belong to their respective owners and are shown only as examples of the output.
 

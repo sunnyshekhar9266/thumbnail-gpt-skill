@@ -135,7 +135,15 @@ A thumbnail made with the ChatGPT workflow for the video "What if you kill Mende
 | **Image 3** | Game logo, placed unchanged in the top-left corner |
 | **Prompt idea** | "Image 1 is the left character: keep face and features exactly. Image 2 is the right character: keep as is. Image 3 is the logo: place unchanged top left. Red split-screen, bold white and red lettering." |
 
-Characters and logo belong to their respective owners and are shown only as an example of the output.
+### More examples, no AI image needed
+
+These were built with the free option in `SKILL.md` (Route C): real game frames, the real logo, and lettering added with code.
+
+| Split face | Before / after | Arrow |
+|---|---|---|
+| ![100% to 0%](docs/examples/restart-100-to-0.jpg) | ![Broke / Rich](docs/examples/broke-rich.jpg) | ![Bigfoot?](docs/examples/bigfoot.jpg) |
+
+Characters, game images and logos belong to their respective owners and are shown only as examples of the output.
 
 ## Demo: API route (optional)
 

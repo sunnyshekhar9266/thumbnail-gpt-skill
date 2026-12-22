@@ -25,10 +25,35 @@ See SKILL.md. No keys, photos or personal data are stored in this repo.
 
 ## Install
 
-1. Copy this folder into your Claude skills folder, named `thumbnail-gpt`:
-   - Windows: `%USERPROFILE%\.claude\skills\thumbnail-gpt`
-   - macOS / Linux: `~/.claude/skills/thumbnail-gpt`
-2. Restart Claude Code (or start a new session). The skill is picked up from `SKILL.md`.
+### Easy way: let Claude do it
+
+Paste this into Claude Code:
+
+> Install this skill for me: https://github.com/sunnyshekhar9266/thumbnail-gpt-skill
+> Put it in my Claude skills folder as `thumbnail-gpt` and install Pillow.
+
+Then restart Claude Code (or start a new session).
+
+Using the Claude app instead? Download this repo as a ZIP (**Code > Download ZIP**) and upload it as a skill, if your account allows custom skills.
+
+**Three things only you can do:**
+
+1. Install the Claude extension in Chrome from https://claude.ai/chrome and sign in with your Claude account.
+2. Sign in to chatgpt.com in the same Chrome, and keep Chrome open. Never give Claude your password.
+3. Have your pictures ready: a photo of your face, a frame from your video and the logos.
+
+**Check that it works.** Ask Claude:
+
+> Use the thumbnail-gpt skill. What do you need from me to make a thumbnail?
+
+### Manual way
+
+1. Download the skill into your Claude skills folder:
+   - Windows (Command Prompt): `git clone https://github.com/sunnyshekhar9266/thumbnail-gpt-skill "%USERPROFILE%\.claude\skills\thumbnail-gpt"`
+   - macOS / Linux: `git clone https://github.com/sunnyshekhar9266/thumbnail-gpt-skill ~/.claude/skills/thumbnail-gpt`
+   - No Git? Use **Code > Download ZIP**, unzip it, rename the folder to `thumbnail-gpt` and move it into `.claude/skills` in your home folder.
+2. Install Pillow, used for adding text: `pip install pillow`
+3. Restart Claude Code, then do the three things above.
 
 ## Demo: your first thumbnail (browser route)
 

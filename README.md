@@ -1,9 +1,14 @@
-﻿# thumbnail-gpt
+# thumbnail-gpt
+
+Created by Sunny Shekhar ([@sunnyshekhar9266](https://github.com/sunnyshekhar9266))
 
 A Claude skill that makes YouTube thumbnails by driving ChatGPT image generation with your own reference images (face photo, game frame, logos).
 
 - Browser route: uses a normal ChatGPT subscription.
 - Optional API route: scripts/make_thumbnail.py (needs OpenAI API credit; key via OPENAI_API_KEY env var only).
+
+- `docs/layouts.md`: which layout fits which kind of video.
+- `scripts/add_text.py`: adds lettering, stickers, arrows and logos afterwards, free and offline.
 
 See SKILL.md. No keys, photos or personal data are stored in this repo.
 
@@ -60,7 +65,7 @@ my-refs/
 
 > Make the expression more shocked, and shrink the logo.
 
-Claude replies in the same ChatGPT chat, so the references stay in context. Ask for 2-3 variants and pick one. Add the title text yourself in your editor so it stays editable.
+Claude replies in the same ChatGPT chat, so the references stay in context. Ask for 2-3 variants and pick one. Claude can then add the lettering with `scripts/add_text.py`, or you can add it in your own editor.
 
 ## You don't write the prompt, Claude does
 
@@ -119,6 +124,27 @@ python scripts/make_thumbnail.py --out out --scene scene.png --prompt-file promp
 ```
 
 `--dry-run` shows what would be sent without spending credit. Remove it to generate 16:9 variants into `out/`.
+
+## Add the lettering
+
+```
+python scripts/add_text.py --image raw.png --spec spec.json --font Bold.ttf --out thumbnail.jpg
+```
+
+Example `spec.json`:
+
+```json
+{
+  "darken_bottom": true,
+  "text": [{"t": "4-2", "x": 440, "y": 1030, "size": 300, "color": "#ff1c20", "anchor": "ms"},
+           {"t": "4-5", "x": 1480, "y": 1030, "size": 300, "color": "#28ff6e", "anchor": "ms"}],
+  "stickers": [{"t": "EP 9", "x": 50, "y": 45, "size": 62}],
+  "arrows": [{"from": [1240, 215], "bend": [1120, 160], "to": [1000, 290]}],
+  "logos": [{"file": "logos/game.png", "x": 40, "y": 40, "width": 230}]
+}
+```
+
+Positions are pixels on a 1920x1080 picture. Use any bold font you have the right to use.
 
 ## Tips
 

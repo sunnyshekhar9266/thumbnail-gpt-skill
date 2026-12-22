@@ -14,6 +14,9 @@ Reference images:
   Default logos come from        <THUMB_REFS_DIR>/logos/
   THUMB_REFS_DIR defaults to ./refs . Nothing in those folders is ever committed.
 
+Model: defaults to gpt-image-2.6-sunburst (gpt-image-1 was shut down in October 2026).
+Change it with --model or the OPENAI_IMAGE_MODEL environment variable.
+
 Key: read from the OPENAI_API_KEY environment variable only. It is never printed,
 logged or written to disk.
 """
@@ -78,7 +81,7 @@ def main():
     ap.add_argument("-n", type=int, default=3, help="number of variants")
     ap.add_argument("--size", default="1536x1024", choices=["1024x1024", "1536x1024", "1024x1536", "auto"])
     ap.add_argument("--quality", default="high", choices=["low", "medium", "high", "auto"])
-    ap.add_argument("--model", default=os.environ.get("OPENAI_IMAGE_MODEL", "gpt-image-1"))
+    ap.add_argument("--model", default=os.environ.get("OPENAI_IMAGE_MODEL", "gpt-image-2.6-sunburst"))
     ap.add_argument("--dry-run", action="store_true", help="list what would be sent; spend nothing")
     a = ap.parse_args()
 
